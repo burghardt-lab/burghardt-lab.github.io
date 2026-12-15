@@ -93,6 +93,17 @@
   orcid: 0000-0002-5415-1141
   plugin: orcid.py
   file: orcid.yaml
+- id: doi:10.3389/fpsyt.2026.1897501
+  title: Vulnerability and resilience to activity-based anorexia are not sex-dependent
+  authors:
+  - Julie Zhao
+  - Jeff A. Beeler
+  - Nesha S. Burghardt
+  publisher: Frontiers in Psychiatry
+  date: '2026-10-02'
+  link: https://doi.org/hcw88j
+  plugin: sources.py
+  file: sources.yaml
 - id: doi:10.1101/lm.054059.124
   title: Social isolation during adolescence differentially affects spatial learning
     in adult male and female mice
