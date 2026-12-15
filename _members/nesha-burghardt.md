@@ -13,8 +13,11 @@ links:
 
 ---
 ### NESHA BURGHARDT,  PH.D. 
-**Professor of Psychology**\
-insert text
+**PSYCHOLOGY** <br>
+**Clare Booth Luce Professor and Director for the Behavioral Neuroscience Concentration BA Program**
+
+### Areas of Research:
+My research is focused on understanding abnormalities in the neural circuits that underlie different psychiatric disorders, such as anxiety, depression, and anorexia nervosa. My approach involves using behavioral neuroscience to model features of these disorders in rodents and modern molecular tools to identify changes in relevant brain regions. There are currently [four main ongoing projects](https://burghardt-lab.github.io/projects/) in the lab.
 
 ### Academic Training:
 - **2009-2014** &ensp; Research Scientist with Dr. René Hen, Research Foundation for Mental Hygiene, NY
