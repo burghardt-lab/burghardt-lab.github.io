@@ -6,7 +6,7 @@ nav:
 
 # {% include icon.html icon="fa-solid fa-user-plus" %}Join our team:
 
-{% include figure.html image="images/images/Lab photo.pdf" caption="" %}
+{% include figure.html image="images/Lab photo.pdf" caption="" %}
 
 Insert 1-2 sentences about our lab. Ex: \
 "We seek to build a multidisciplinary and diverse team of scientists. Our lab is committed to providing hands-on training and gradually fostering intellectual independence, while tailoring mentorship to individual needs."
